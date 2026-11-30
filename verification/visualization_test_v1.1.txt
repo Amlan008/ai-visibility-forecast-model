@@ -1,0 +1,17 @@
+test_all_station_common (test_charts.ChartTests.test_all_station_common) ... ok
+test_all_station_replay (test_charts.ChartTests.test_all_station_replay) ... ok
+test_missing_probability (test_charts.ChartTests.test_missing_probability) ... ok
+test_station_charts (test_charts.ChartTests.test_station_charts) ... ok
+test_future_report_is_excluded (test_engine.EngineTests.test_future_report_is_excluded) ... ok
+test_manual_csv (test_engine.EngineTests.test_manual_csv) ... ok
+test_metar (test_engine.EngineTests.test_metar) ... ok
+test_missing_data_rejected (test_engine.EngineTests.test_missing_data_rejected) ... ok
+test_mock_awc (test_engine.EngineTests.test_mock_awc) ... ok
+test_replays_all (test_engine.EngineTests.test_replays_all) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 4.246s
+
+OK
+
+Note: chart objects and JSON serialization tested; Streamlit browser rendering not tested (Streamlit unavailable).

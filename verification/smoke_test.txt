@@ -1,0 +1,11 @@
+test_future_report_is_excluded (test_engine.EngineTests.test_future_report_is_excluded) ... ok
+test_manual_csv (test_engine.EngineTests.test_manual_csv) ... ok
+test_metar (test_engine.EngineTests.test_metar) ... ok
+test_missing_data_rejected (test_engine.EngineTests.test_missing_data_rejected) ... ok
+test_mock_awc (test_engine.EngineTests.test_mock_awc) ... ok
+test_replays_all (test_engine.EngineTests.test_replays_all) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.990s
+
+OK
